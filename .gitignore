@@ -1,0 +1,16 @@
+# Projeto Nós Dois — .gitignore
+
+# Segurança: nunca versionar uploads ou configuração de produção
+/uploads/
+*.log
+*.env
+config.local.php
+
+# XAMPP / IDE
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Arquivos PHP compilados
+*.cache
